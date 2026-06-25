@@ -194,6 +194,26 @@ _Coming soon_
 
 _Coming soon_
 
+## Provider Compatibility Notes
+
+Spring AI supports multiple model providers.
+
+| Provider | Base URL | Example Model |
+|-----------|-----------|-----------|
+| OpenAI | https://api.openai.com | gpt-4o |
+| Ollama | http://localhost:11434 | llama3.2 |
+| Mistral AI | https://api.mistral.ai | mistral-large-latest |
+| Groq (OpenAI-compatible) | https://api.groq.com/openai | llama3-70b-8192 |
+
+### Groq Troubleshooting
+
+If you receive a 401 Invalid API Key error:
+
+- Verify your API key begins with `gsk_`
+- Verify the base URL is `https://api.groq.com/openai`
+- Verify the selected model exists in your Groq account
+- Confirm the same key works with a direct curl request
+
 ## 📚 References and Additional Resources
 
 * [Spring AI Reference Documentation](https://docs.spring.io/spring-ai/reference/index.html)
