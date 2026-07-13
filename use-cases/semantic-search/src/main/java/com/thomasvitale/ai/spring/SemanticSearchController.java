@@ -5,6 +5,7 @@ import org.springframework.ai.vectorstore.VectorStore;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
+import jakarta.validation.Valid;
 
 import java.util.List;
 
@@ -18,8 +19,12 @@ class SemanticSearchController {
     }
 
     @PostMapping("/semantic-search")
-    List<InstrumentNote> semanticSearch(@RequestBody String query) {
-        return vectorStore.similaritySearch(SearchRequest.builder().query(query).topK(3).build())
+    List<InstrumentNote> semanticSearch(@Valid @RequestBody SearchQuery request) {
+        return vectorStore.similaritySearch(
+                        SearchRequest.builder()
+                                .query(request.query())
+                                .topK(3)
+                                .build())
                 .stream()
                 .map(document -> new InstrumentNote(document.getText()))
                 .toList();

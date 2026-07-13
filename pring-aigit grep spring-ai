@@ -1,0 +1,9 @@
+[35mdata-ingestion/document-readers/document-readers-markdown-ollama/src/main/java/com/thomasvitale/ai/spring/IngestionPipeline.java[m[36m:[m        vectorStore.add([1;31mnew TokenTextSplitter[m().split(documents));
+[35mdata-ingestion/document-readers/document-readers-pdf-ollama/src/main/java/com/thomasvitale/ai/spring/IngestionPipeline.java[m[36m:[m        vectorStore.add([1;31mnew TokenTextSplitter[m().split(documents));
+[35mdata-ingestion/document-transformers/document-transformers-splitters-ollama/src/main/java/com/thomasvitale/ai/spring/IngestionPipeline.java[m[36m:[m        var textSplitter = [1;31mnew TokenTextSplitter[m();
+[35mobservability/vector-stores/observability-vector-stores-pgvector/src/main/java/com/thomasvitale/ai/spring/IngestionPipeline.java[m[36m:[m        vectorStore.add([1;31mnew TokenTextSplitter[m().split(documents));
+[35mrag/rag-branching/src/main/java/com/thomasvitale/ai/spring/IngestionPipeline.java[m[36m:[m        vectorStore.add([1;31mnew TokenTextSplitter[m().split(documents));
+[35mrag/rag-conditional/src/main/java/com/thomasvitale/ai/spring/IngestionPipeline.java[m[36m:[m        vectorStore.add([1;31mnew TokenTextSplitter[m().split(documents));
+[35mrag/rag-sequential/rag-advanced/src/main/java/com/thomasvitale/ai/spring/IngestionPipeline.java[m[36m:[m        vectorStore.add([1;31mnew TokenTextSplitter[m().split(documents));
+[35mrag/rag-sequential/rag-naive/src/main/java/com/thomasvitale/ai/spring/IngestionPipeline.java[m[36m:[m        vectorStore.add([1;31mnew TokenTextSplitter[m().split(documents));
+[35muse-cases/question-answering/src/main/java/com/thomasvitale/ai/spring/IngestionPipeline.java[m[36m:[m        vectorStore.add([1;31mnew TokenTextSplitter[m().split(documents));
